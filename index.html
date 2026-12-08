@@ -70,8 +70,11 @@ h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.04;letter-spacing:-.05em;mar
  </a>
  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
  <nav class="nav" id="nav" aria-label="Primary">
-  <a href="#orientation-note">Orientation Note</a><a href="#rack-choices">Rack Choices</a><a href="#distance-mode">Distance Mode</a>
-  <a href="#order-trail">Order Trail</a><a href="#fixture-speed">Fixture Speed</a>
+  <a href="#rack-choices">Rack Choices</a>
+  <a href="#orientation-note">Orientation Note</a>
+  <a href="#distance-mode">Distance Mode</a>
+  <a href="#order-trail">Order Trail</a>
+  <a href="#fixture-speed">Fixture Speed</a>
   <a class="nav-cta" href="#rack-choices">Explore Rack Choices</a>
  </nav>
 </div></header>
@@ -101,18 +104,20 @@ h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.04;letter-spacing:-.05em;mar
  </div>
 </div></section>
 
-<section class="section" id="orientation-note"><div class="wrap">
- <div class="section-head reveal"><div><span class="section-index">01 / Orientation Note</span><h2>A fictional picking room in label order</h2></div><p class="section-note">The sample room runs from intake to reserve to dispatch. Labels follow that order down the aisle; the map below names the three sections and the code printed on each plate.</p></div>
- <div class="note-card reveal"><div><h3>How labels follow the order</h3><p>Racking map and highly readable paper label fixtures. Designed for warehouse education teams. Each plate is a fixture with a name, a code and a stated distance — not a live location signal.</p></div><div class="map-grid"><div class="map-cell">BAY A<span>INTAKE · 1.5 m</span></div><div class="map-cell">BAY B<span>RESERVE · 3 m</span></div><div class="map-cell">BAY C<span>DISPATCH · 6 m</span></div></div></div>
-</div></section>
-
 <section class="section rack-section" id="rack-choices"><div class="wrap">
- <div class="section-head reveal"><div><span class="section-index">02 / Rack Choices</span><h2>Activate a rack section</h2></div><p class="section-note">Three sections are shown. The active choice is labelled and its fixture content sits beside the controls.</p></div>
+ <div class="section-head reveal"><div><span class="section-index">01 / Rack Choices</span><h2>Activate a rack section</h2></div><p class="section-note">Three sections are shown. The active choice is labelled and its fixture content sits beside the controls.</p></div>
  <div class="workspace">
   <div class="controls reveal"><h3>Rack section</h3><p class="hint">Select a bay to open its fixture content.</p><div class="choice-list" id="rackChoices" role="group" aria-label="Rack section selection"></div></div>
   <div class="result reveal" id="rackResult"><div class="result-top"><span class="result-label">Result · fixture content</span><span class="status-pill" id="rackStatus">Active section: Bay A</span></div><div class="visual"><div class="fixture-card"><div class="fixture-line"><span>Plate name</span><b id="rackPlate">BAY A · INTAKE</b></div><div class="fixture-line"><span>Plate code</span><b id="rackCode">IN-01</b></div><div class="fixture-line"><span>Aisle distance</span><b id="rackDistance">1.5 m</b></div><div class="fixture-line"><span>Fixture contents</span><b id="rackContents">incoming cartons</b></div></div></div><div class="readout"><span>Section: <b id="rackReadout">Bay A</b></span><span class="sep">/</span><span>Code: <b id="rackCodeReadout">IN-01</b></span><span class="sep">/</span><span>Distance: <b id="rackDistanceReadout">1.5</b> m</span></div></div>
  </div>
 </div></section>
+
+<section class="section" id="orientation-note"><div class="wrap">
+ <div class="section-head reveal"><div><span class="section-index">02 / Orientation Note</span><h2>A fictional picking room in label order</h2></div><p class="section-note">The sample room runs from intake to reserve to dispatch. Labels follow that order down the aisle; the map below names the three sections and the code printed on each plate.</p></div>
+ <div class="note-card reveal"><div><h3>How labels follow the order</h3><p>Racking map and highly readable paper label fixtures. Designed for warehouse education teams. Each plate is a fixture with a name, a code and a stated distance — not a live location signal.</p></div><div class="map-grid"><div class="map-cell">BAY A<span>INTAKE · 1.5 m</span></div><div class="map-cell">BAY B<span>RESERVE · 3 m</span></div><div class="map-cell">BAY C<span>DISPATCH · 6 m</span></div></div></div>
+</div></section>
+
+
 
 <section class="section" id="distance-mode"><div class="wrap">
  <div class="section-head reveal"><div><span class="section-index">03 / Distance Mode</span><h2>Near or far legibility</h2></div><p class="section-note">Switch the cropped specimen from near to far and state its legibility in words. Reference labels stay beside the preview.</p></div>
